@@ -1,0 +1,28 @@
+#textLabel {
+    display: block;
+    text-align: center;
+    font-size: 100px;
+}
+
+#increaseButton, #decreaseButton {
+    display: block;
+    text-align: center;
+    font-size: 30px;
+    margin: 10px auto;
+}
+
+#increaseButton {
+    background-color: green;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+#decreaseButton {
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
